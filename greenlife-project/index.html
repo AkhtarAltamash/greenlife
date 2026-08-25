@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenLife - Smart Eco-Friendly Lifestyle Portal</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome 6 Icons (No Emojis) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- AOS (Animate On Scroll) CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/views.css">
+</head>
+
+<body>
+
+  <!-- Header / Navigation-->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#section-home" class="logoGroup">
+        <i class="fa-solid fa-tree"></i>
+        <span class="brandName">GreenLife</span>
+      </a>
+
+      <nav id="main-nav" class="main-nav">
+        <ul class="navLinks">
+          <li class="navItem">
+            <a href="#section-home" class="navLink active" data-target="section-home">Home</a>
+            <div class="activeIndicator"></div>
+          </li>
+          <li class="navItem">
+            <a href="#section-about" class="navLink" data-target="section-about">About</a>
+            <div class="activeIndicator"></div>
+          </li>
+          <li class="navItem">
+            <a href="#section-tips" class="navLink" data-target="section-tips">Tips</a>
+            <div class="activeIndicator"></div>
+          </li>
+          <li class="navItem">
+            <a href="#section-recycling" class="navLink" data-target="section-recycling">Recycling</a>
+            <div class="activeIndicator"></div>
+          </li>
+          <li class="navItem">
+            <a href="#section-products" class="navLink" data-target="section-products">Products</a>
+            <div class="activeIndicator"></div>
+          </li>
+          <li class="navItem">
+            <a href="#section-challenges" class="navLink" data-target="section-challenges">Challenges</a>
+            <div class="activeIndicator"></div>
+          </li>
+          <li class="navItem">
+            <a href="#section-eco-score" class="navLink" data-target="section-eco-score">Eco Score</a>
+            <div class="activeIndicator"></div>
+          </li>
+          <li class="navItem">
+            <a href="#section-gallery" class="navLink" data-target="section-gallery">Gallery</a>
+            <div class="activeIndicator"></div>
+          </li>
+          <li class="navItem">
+            <a href="#section-contact" class="navLink" data-target="section-contact">Contact</a>
+            <div class="activeIndicator"></div>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="profileGroup">
+        <a href="#section-ai-assistant" class="aiLink scroll-btn" data-target="section-ai-assistant">
+          <i class="fa-solid fa-robot"></i> <span class="ai-link-text">AI Eco Assistant</span>
+        </a>
+        <a href="#section-profile" class="userBadge scroll-btn" id="nav-profile-btn" data-target="section-profile">
+          <span id="nav-username">Profile</span>
+          <i class="fa-solid fa-user"></i>
+        </a>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="container">
+
+    <!-- Section 1: Home -->
+    <section id="section-home" class="page-section">
+      <div class="figma-hero">
+        <div class="figma-hero-content" data-aos="fade-right">
+          <span class="figma-hero-badge">Smart Eco-Friendly Lifestyle</span>
+          <h1 class="figma-hero-title">Small Steps.<br>Big Impact.</h1>
+          <p class="figma-hero-desc">Discover simple ways to live greener, waste less, and build habits that make a
+            difference. Together, we can shape a sustainable future.</p>
+          <div class="figma-hero-btns">
+            <a href="#section-profile" class="btn-figma-primary scroll-btn" data-target="section-profile">Get
+              Started</a>
+            <a href="#section-tips" class="btn-figma-secondary scroll-btn" data-target="section-tips">Explore Tips</a>
+          </div>
+          <div class="figma-hero-guarantee">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>Practical habits for a healthier planet.</span>
+          </div>
+        </div>
+        <div class="figma-hero-img-container" data-aos="fade-left">
+          <img src="images/mt76xov9-rncyvyn.png" alt="GreenLife Hero Illustration">
+        </div>
+      </div>
+
+      <!-- Featured Tips Section-->
+      <div class="figma-home-section">
+        <div data-aos="fade-up">
+          <h2 class="figma-section-title">Simple habits. Real impact.</h2>
+          <p class="figma-section-subtitle">Start with small changes that fit naturally into your everyday life.</p>
+        </div>
+        <div class="figma-cards-grid-4">
+          <div class="figma-card-tip" data-aos="fade-up" data-aos-delay="100">
+            <div class="figma-card-icon-wrapper">
+              <i class="fa-solid fa-lightbulb"></i>
+            </div>
+            <span class="figma-card-tag">ENERGY</span>
+            <h3 class="figma-card-title">Save Energy</h3>
+            <p class="figma-card-desc">Turn off lights and unplug appliances when not in use to reduce your carbon
+              footprint.</p>
+          </div>
+          <div class="figma-card-tip" data-aos="fade-up" data-aos-delay="200">
+            <div class="figma-card-icon-wrapper">
+              <i class="fa-solid fa-droplet"></i>
+            </div>
+            <span class="figma-card-tag">WATER</span>
+            <h3 class="figma-card-title">Save Water</h3>
+            <p class="figma-card-desc">Shorten showers and fix leaks. Every drop saved helps maintain healthy water
+              systems.</p>
+          </div>
+          <div class="figma-card-tip" data-aos="fade-up" data-aos-delay="300">
+            <div class="figma-card-icon-wrapper">
+              <i class="fa-solid fa-leaf"></i>
+            </div>
+            <span class="figma-card-tag">LIFESTYLE</span>
+            <h3 class="figma-card-title">Go Green</h3>
+            <p class="figma-card-desc">Adopt reusable grocery bags, reusable travel mugs, and organic household goods.
+            </p>
+          </div>
+          <div class="figma-card-tip" data-aos="fade-up" data-aos-delay="400">
+            <div class="figma-card-icon-wrapper">
+              <i class="fa-solid fa-recycle"></i>
+            </div>
+            <span class="figma-card-tag">WASTE</span>
+            <h3 class="figma-card-title">Recycle More</h3>
+            <p class="figma-card-desc">Learn the rules of local garbage separators to make sorting second-nature.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Green Products-->
+      <div class="figma-home-section alt-bg">
+        <div data-aos="fade-up">
+          <h2 class="figma-section-title">Better choices for everyday life</h2>
+          <p class="figma-section-subtitle">High-quality sustainable products for eco-conscious living.</p>
+        </div>
+        <div class="figma-cards-grid-3">
+          <div class="figma-card-product" data-aos="zoom-in" data-aos-delay="100">
+            <img src="images/mt76xov9-ezbk79n.png" alt="Bamboo Toothbrush" class="figma-card-product-img">
+            <div class="figma-card-product-content">
+              <span class="figma-card-tag">PERSONAL CARE</span>
+              <h3 class="figma-card-title">Bamboo Toothbrush</h3>
+              <p class="figma-card-desc">Biodegradable organic bamboo handle with soft charcoal-infused bristles.</p>
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
+                <span style="font-weight:700; font-size:1.125rem; color:var(--primary-green);">$3.99</span>
+                <button class="btn-figma-primary" onclick="App.openProductDetailModal('prod-1')"
+                  style="padding: 8px 16px; font-size: 13px;">Buy Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="figma-card-product" data-aos="zoom-in" data-aos-delay="200">
+            <img src="images/mt76xov9-jqfea0u.png" alt="Reusable Water Bottle" class="figma-card-product-img">
+            <div class="figma-card-product-content">
+              <span class="figma-card-tag">ACCESSORIES</span>
+              <h3 class="figma-card-title">Reusable Water Bottle</h3>
+              <p class="figma-card-desc">Vacuum insulated double-wall stainless steel bottle. Keeps drinks cold for 24h.
+              </p>
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
+                <span style="font-weight:700; font-size:1.125rem; color:var(--primary-green);">$12.99</span>
+                <button class="btn-figma-primary" onclick="App.openProductDetailModal('prod-2')"
+                  style="padding: 8px 16px; font-size: 13px;">Buy Now</button>
+              </div>
+            </div>
+          </div>
+          <div class="figma-card-product" data-aos="zoom-in" data-aos-delay="300">
+            <img src="images/mt76xov9-1x7cj1k.png" alt="Eco Laundry Sheets" class="figma-card-product-img">
+            <div class="figma-card-product-content">
+              <span class="figma-card-tag">HOME & KITCHEN</span>
+              <h3 class="figma-card-title">Eco Laundry Detergent</h3>
+              <p class="figma-card-desc">Plant-powered concentrated sheets, zero-waste plastic free cardboard packaging.
+              </p>
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
+                <span style="font-weight:700; font-size:1.125rem; color:var(--primary-green);">$8.99</span>
+                <button class="btn-figma-primary" onclick="App.openProductDetailModal('prod-3')"
+                  style="padding: 8px 16px; font-size: 13px;">Buy Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Active Challenge Banner-->
+      <div class="figma-challenge-banner" data-aos="fade-up">
+        <div>
+          <span class="figma-card-tag"
+            style="display:flex; align-items:center; gap:6px; color:var(--gold-accent); margin-bottom:8px;">
+            <i class="fa-solid fa-trophy"></i> ACTIVE CHALLENGE
+          </span>
+          <h2 class="figma-section-title" style="font-size:1.75rem;">7 Day Plastic-Free Challenge</h2>
+          <p class="figma-hero-desc">Avoid single-use plastic for seven days. Track your progress daily and win
+            community impact badges.</p>
+        </div>
+        <a href="#section-challenges" class="btn-figma-primary scroll-btn" data-target="section-challenges">Join
+          Challenge</a>
+      </div>
+
+      <!-- AI Eco Assistant Banner -->
+      <div class="figma-ai-banner" data-aos="flip-up">
+        <div style="display:flex; align-items:center; gap:24px;">
+          <div class="figma-ai-avatar">
+            <i class="fa-solid fa-robot"></i>
+          </div>
+          <div>
+            <h2 style="font-size:1.75rem; font-weight:700; color:var(--white); margin-bottom:4px;">Need help living
+              greener?</h2>
+            <p style="color:var(--pill-bg); font-size:0.9375rem;">Get personalized eco-friendly suggestions based on
+              your daily lifestyle, diet, and waste patterns.</p>
+          </div>
+        </div>
+        <a href="#section-ai-assistant" class="btn-figma-white scroll-btn" data-target="section-ai-assistant">Ask AI Eco
+          Assistant</a>
+      </div>
+    </section>
+
+    <!-- Section 2: About Us (#section-about)-->
+    <section id="section-about" class="page-section">
+      <div class="view-header" data-aos="fade-up">
+        <h1 class="figma-section-title">About GreenLife</h1>
+        <p class="figma-section-subtitle">Making sustainable living simpler for everyone.</p>
+      </div>
+      <div class="view-content-wrapper">
+        <div class="mission-card" data-aos="zoom-in">
+          <div class="mission-icon">
+            <i class="fa-solid fa-bullseye"></i>
+          </div>
+          <div>
+            <h3 style="font-size:1.25rem; font-weight:700; margin-bottom:8px;">Our Mission</h3>
+            <p style="color:var(--text-muted); font-size:1rem; line-height:1.6;">To inspire and empower individuals to
+              adopt sustainable lifestyles and protect our planet, ensuring future generations inherit a thriving, green
+              world.</p>
+          </div>
+        </div>
+
+        <div style="margin-bottom: 60px;">
+          <h2 class="figma-section-title" style="margin-bottom:24px;" data-aos="fade-up">What we're working toward</h2>
+          <div class="figma-cards-grid-4">
+            <div class="figma-card-tip" data-aos="fade-up" data-aos-delay="100">
+              <div class="figma-card-icon-wrapper"><i class="fa-solid fa-globe"></i></div>
+              <h3 class="figma-card-title">Environmental Awareness</h3>
+              <p class="figma-card-desc">Providing scientifically backed metrics and guides that educate citizens about
+                climate action.</p>
+            </div>
+            <div class="figma-card-tip" data-aos="fade-up" data-aos-delay="200">
+              <div class="figma-card-icon-wrapper"><i class="fa-solid fa-tree"></i></div>
+              <h3 class="figma-card-title">Sustainable Living</h3>
+              <p class="figma-card-desc">Transforming abstract green ideas into bite-sized actionable daily changes that
+                anyone can fit in.</p>
+            </div>
+            <div class="figma-card-tip" data-aos="fade-up" data-aos-delay="300">
+              <div class="figma-card-icon-wrapper"><i class="fa-solid fa-recycle"></i></div>
+              <h3 class="figma-card-title">Practical Eco Solutions</h3>
+              <p class="figma-card-desc">Developing clear sorting and recycling indexes to remove confusion from waste
+                management.</p>
+            </div>
+            <div class="figma-card-tip" data-aos="fade-up" data-aos-delay="400">
+              <div class="figma-card-icon-wrapper"><i class="fa-solid fa-seedling"></i></div>
+              <h3 class="figma-card-title">Greener Future</h3>
+              <p class="figma-card-desc">Growing a local consumer standard where organic products are accessible and
+                affordable for all.</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="figma-section-title" style="margin-bottom:24px;" data-aos="fade-up">Meet Our Team</h2>
+          <div class="figma-cards-grid-4">
+            <div class="team-card" data-aos="fade-up" data-aos-delay="100">
+              <img src="images/Umm e Hani.jpg" alt="Umm e Hani" class="team-img">
+              <div class="team-info">
+                <h3 style="font-size:1.125rem; font-weight:700;">Umm e Hani</h3>
+                <p style="color:var(--text-muted); font-size:0.875rem;">UI/UX Designer</p>
+              </div>
+            </div>
+            <div class="team-card" data-aos="fade-up" data-aos-delay="200">
+              <img src="images/Basit.jpg" alt="Abdul Basit" class="team-img">
+              <div class="team-info">
+                <h3 style="font-size:1.125rem; font-weight:700;">Abdul Basit</h3>
+                <p style="color:var(--text-muted); font-size:0.875rem;">Developer</p>
+              </div>
+            </div>
+            <div class="team-card" data-aos="fade-up" data-aos-delay="300">
+              <img src="images/Arqam.jpg" alt="Arqam" class="team-img">
+              <div class="team-info">
+                <h3 style="font-size:1.125rem; font-weight:700;">Arqam</h3>
+                <p style="color:var(--text-muted); font-size:0.875rem;">Graphic Designer</p>
+              </div>
+            </div>
+            <div class="team-card" data-aos="fade-up" data-aos-delay="400">
+              <img src="images/Ateeb.jpg" alt="Ateeb" class="team-img">
+              <div class="team-info">
+                <h3 style="font-size:1.125rem; font-weight:700;">Ateeb</h3>
+                <p style="color:var(--text-muted); font-size:0.875rem;">Documentation Expert</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Eco-Friendly Tips (#section-tips) -->
+    <section id="section-tips" class="page-section">
+      <div class="view-header" data-aos="fade-up">
+        <h1 class="figma-section-title">Eco-Friendly Tips</h1>
+        <p class="figma-section-subtitle">Practical ideas for a better and greener lifestyle.</p>
+      </div>
+      <div class="view-content-wrapper">
+        <div class="controls-bar" data-aos="fade-up">
+          <div class="search-box-wrapper">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="tips-search" class="search-input" placeholder="Search tips...">
+          </div>
+          <div class="category-chips" id="tips-category-filter">
+            <button class="chip active" data-cat="all">All</button>
+            <button class="chip" data-cat="Recycling">Recycling</button>
+            <button class="chip" data-cat="Energy">Energy</button>
+            <button class="chip" data-cat="Water">Water</button>
+            <button class="chip" data-cat="Sustainable Living">Sustainable Living</button>
+          </div>
+        </div>
+        <div id="tips-grid" class="figma-cards-grid-2"></div>
+      </div>
+    </section>
+
+    <!-- Section 4: Recycling Guide (#section-recycling)-->
+    <section id="section-recycling" class="page-section">
+      <div class="view-header" data-aos="fade-up">
+        <h1 class="figma-section-title">Recycling Guide</h1>
+        <p class="figma-section-subtitle">Know what goes where. Prevent soil toxicity and improve city reuse
+          performance.</p>
+      </div>
+      <div class="view-content-wrapper">
+        <div class="controls-bar" data-aos="fade-up">
+          <div class="search-box-wrapper">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="recycling-search" class="search-input"
+              placeholder="Search items e.g. plastic bottle...">
+          </div>
+          <div class="category-chips" id="recycling-category-filter">
+            <button class="chip active" data-cat="all">All</button>
+            <button class="chip" data-cat="Recycle">Recycle</button>
+            <button class="chip" data-cat="Compost">Compost</button>
+            <button class="chip" data-cat="Hazardous">Hazardous</button>
+          </div>
+        </div>
+        <div id="recycling-grid" style="display:flex; flex-direction:column; gap:16px;"></div>
+      </div>
+    </section>
+
+    <!-- Section 5: Green Products (#section-products) -->
+    <section id="section-products" class="page-section">
+      <div class="view-header" data-aos="fade-up">
+        <h1 class="figma-section-title">Green Products</h1>
+        <p class="figma-section-subtitle">Explore eco-certified, zero-waste products for your home and lifestyle.</p>
+      </div>
+      <div class="view-content-wrapper">
+        <div class="controls-bar" data-aos="fade-up">
+          <div class="search-box-wrapper">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="products-search" class="search-input" placeholder="Search products...">
+          </div>
+          <div class="category-chips" id="products-category-filter">
+            <button class="chip active" data-cat="all">All</button>
+            <button class="chip" data-cat="Personal Care">Personal Care</button>
+            <button class="chip" data-cat="Accessories">Accessories</button>
+            <button class="chip" data-cat="Home & Kitchen">Home & Kitchen</button>
+          </div>
+        </div>
+        <div id="products-grid" class="figma-cards-grid-3"></div>
+      </div>
+    </section>
+
+    <!-- Section 6: Eco Challenges-->
+    <section id="section-challenges" class="page-section">
+      <div class="view-header" data-aos="fade-up">
+        <h1 class="figma-section-title">Eco Challenges</h1>
+        <p class="figma-section-subtitle">Take on environmental challenges, track progress, and build long-term green
+          habits.</p>
+      </div>
+      <div class="view-content-wrapper">
+        <div id="challenges-grid" class="figma-cards-grid-2"></div>
+      </div>
+    </section>
+
+    <!-- Section 7: AI Eco Assistant-->
+    <section id="section-ai-assistant" class="page-section">
+      <div class="view-header" data-aos="fade-up">
+        <h1 class="figma-section-title">AI Eco Assistant</h1>
+        <p class="figma-section-subtitle">Get instant tailored sustainability advice based on your daily lifestyle
+          focus.</p>
+      </div>
+      <div class="view-content-wrapper">
+        <div class="ai-chat-layout">
+          <div class="ai-sidebar" data-aos="fade-right">
+            <h3 style="font-size:1.125rem; font-weight:700;">Preferences</h3>
+            <div class="form-group">
+              <label class="form-label">Your Name</label>
+              <input type="text" id="ai-user-name" class="form-input" placeholder="Enter your name">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Lifestyle Focus</label>
+              <select id="ai-user-focus" class="form-select">
+                <option value="Recycling">Recycling & Waste</option>
+                <option value="Energy">Energy Saving</option>
+                <option value="Water">Water Conservation</option>
+                <option value="Sustainable Shopping">Sustainable Shopping</option>
+              </select>
+            </div>
+            <button id="ai-save-pref-btn" class="btn-figma-secondary" style="width:100%;">
+              <i class="fa-solid fa-floppy-disk"></i> Update Preferences
+            </button>
+          </div>
+
+          <div class="ai-chat-card" data-aos="fade-left">
+            <div class="chat-chips">
+              <button class="preset-chip" data-query="How can I reduce plastic in my daily routine?">Reduce
+                plastic</button>
+              <button class="preset-chip" data-query="Give me 3 easy energy saving tips for home.">Energy tips</button>
+              <button class="preset-chip" data-query="What household items can be composted?">Composting guide</button>
+              <button class="preset-chip" data-query="How do I calculate my water footprint?">Water footprint</button>
+            </div>
+            <div id="chat-messages" class="chat-messages-area">
+              <div class="chat-bubble bot">
+                Hello! I am your GreenLife AI Assistant. Ask me anything about saving energy, water, recycling, or
+                eco-friendly habits!
+              </div>
+            </div>
+            <div style="display:flex; gap:12px;">
+              <input type="text" id="chat-input" class="form-input"
+                placeholder="Type your sustainability question here...">
+              <button id="chat-send-btn" class="btn-figma-primary">
+                <i class="fa-solid fa-paper-plane"></i> Send
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Eco Score-->
+    <section id="section-eco-score" class="page-section">
+      <div class="view-header" style="text-align:center;" data-aos="fade-up">
+        <h1 class="figma-section-title">Your Eco Score</h1>
+        <p class="figma-section-subtitle">Track your cumulative environmental rating based on active habits and
+          completed challenges.</p>
+      </div>
+      <div class="view-content-wrapper">
+        <div class="eco-score-dashboard" data-aos="zoom-in">
+          <div class="score-ring-wrapper">
+            <svg class="score-ring-svg" viewBox="0 0 200 200">
+              <circle class="score-ring-bg" cx="100" cy="100" r="90"></circle>
+              <circle id="score-ring-bar" class="score-ring-progress" cx="100" cy="100" r="90"></circle>
+            </svg>
+            <div class="score-ring-text">
+              <span id="eco-score-number" class="score-number">75</span>
+              <span class="score-label">out of 100</span>
+            </div>
+          </div>
+
+          <h2 id="eco-score-badge-rank" style="font-size:1.5rem; color:var(--secondary-green); margin-bottom:8px;">
+            <i class="fa-solid fa-trophy"></i> Eco Explorer
+          </h2>
+          <p style="color:var(--text-muted); font-size:0.9375rem; max-width:400px;">
+            Great job! You have completed multiple sustainability challenges and saved significant waste this week.
+          </p>
+
+          <div class="score-stats-grid">
+            <div>
+              <div id="stat-completed-count" style="font-size:1.5rem; font-weight:800; color:var(--primary-green);">4
+              </div>
+              <div style="font-size:0.8125rem; color:var(--text-muted);">Completed Tasks</div>
+            </div>
+            <div>
+              <div id="stat-plastic-saved" style="font-size:1.5rem; font-weight:800; color:var(--primary-green);">12.5
+                kg</div>
+              <div style="font-size:0.8125rem; color:var(--text-muted);">Plastic Avoided</div>
+            </div>
+            <div>
+              <div id="stat-water-saved" style="font-size:1.5rem; font-weight:800; color:var(--primary-green);">140 L
+              </div>
+              <div style="font-size:0.8125rem; color:var(--text-muted);">Water Saved</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: Gallery & Videos-->
+    <section id="section-gallery" class="page-section">
+      <div class="view-header" data-aos="fade-up">
+        <h1 class="figma-section-title">Gallery & Videos</h1>
+        <p class="figma-section-subtitle">Sustainability imagery, educational video guides, and awareness posters.</p>
+      </div>
+      <div class="view-content-wrapper">
+        <div class="controls-bar" data-aos="fade-up">
+          <div class="category-chips" id="gallery-category-filter">
+            <button class="chip active" data-cat="all">All</button>
+            <button class="chip" data-cat="Videos">Videos</button>
+            <button class="chip" data-cat="Images">Images</button>
+            <button class="chip" data-cat="Posters">Posters</button>
+          </div>
+        </div>
+        <div id="gallery-grid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- Section 10: Contact Us-->
+    <section id="section-contact" class="page-section">
+      <div class="view-header" data-aos="fade-up">
+        <h1 class="figma-section-title">Contact & Feedback</h1>
+        <p class="figma-section-subtitle">Have questions or suggestions? Get in touch with our team.</p>
+      </div>
+      <div class="view-content-wrapper">
+        <div class="contact-grid">
+          <div class="figma-card-tip" data-aos="fade-right">
+            <h3 style="font-size:1.25rem; font-weight:700;">Send Feedback</h3>
+            <form id="contact-form" style="display:flex; flex-direction:column; gap:16px; margin-top:16px;">
+              <div class="form-group">
+                <label class="form-label">Full Name</label>
+                <input type="text" id="contact-name" class="form-input" placeholder="Your name" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Email Address</label>
+                <input type="email" id="contact-email" class="form-input" placeholder="Your email address" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Message</label>
+                <textarea id="contact-msg" class="form-textarea" rows="4"
+                  placeholder="Share your feedback or questions..." required></textarea>
+              </div>
+              <button type="submit" class="btn-figma-primary">
+                <i class="fa-solid fa-paper-plane"></i> Submit Feedback
+              </button>
+            </form>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:20px;" data-aos="fade-left">
+            <div class="contact-info-card">
+              <i class="fa-solid fa-envelope"></i>
+              <div>
+                <h4 style="font-size:1rem; font-weight:700; color:var(--primary-green);">Email Us</h4>
+                <p style="color:var(--text-muted); font-size:0.9375rem;">support@greenlife.org</p>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <i class="fa-solid fa-phone"></i>
+              <div>
+                <h4 style="font-size:1rem; font-weight:700; color:var(--primary-green);">Call Us</h4>
+                <p style="color:var(--text-muted); font-size:0.9375rem;">+1 (800) 555-GREEN</p>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <h4 style="font-size:1rem; font-weight:700; color:var(--primary-green);">Headquarters</h4>
+                <p style="color:var(--text-muted); font-size:0.9375rem;">100 Eco Way, Sustainable City, CA 94016</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 11: User Profile-->
+    <section id="section-profile" class="page-section">
+      <div class="view-header" style="text-align:center;" data-aos="fade-up">
+        <h1 class="figma-section-title">User Profile</h1>
+        <p class="figma-section-subtitle">Manage your preferences and personalized eco settings.</p>
+      </div>
+      <div class="view-content-wrapper">
+        <div class="profile-card" data-aos="zoom-in">
+          <form id="profile-form">
+            <div class="form-group">
+              <label class="form-label">First Name</label>
+              <input type="text" id="profile-first-name" class="form-input" placeholder="Enter your first name"
+                required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Lifestyle Focus Interest</label>
+              <select id="profile-interest" class="form-select">
+                <option value="Recycling">Recycling & Waste Reduction</option>
+                <option value="Energy">Energy Saving</option>
+                <option value="Water">Water Conservation</option>
+                <option value="Sustainable Shopping">Sustainable Shopping</option>
+              </select>
+            </div>
+            <button type="submit" class="btn-figma-primary" style="width:100%; margin-top:12px;">
+              <i class="fa-solid fa-check"></i> Save Preferences
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer-->
+  <footer class="footerContainer">
+    <div class="footerTop">
+      <div class="footerBrand">
+        <div class="logoGroup">
+          <i class="fa-solid fa-tree"></i>
+          <span class="brandName">GreenLife</span>
+        </div>
+        <p>Together we can create a greener planet. Explore simple ways to live sustainably, waste less, and grow
+          healthier communities.</p>
+        <p style="font-weight:700; color:var(--white); margin-top:8px;">"Small Steps. Big Impact."</p>
+      </div>
+      <div class="footerCol">
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="#section-home" class="scroll-btn" data-target="section-home">Home Page</a></li>
+          <li><a href="#section-about" class="scroll-btn" data-target="section-about">About Us</a></li>
+          <li><a href="#section-tips" class="scroll-btn" data-target="section-tips">Eco Tips</a></li>
+          <li><a href="#section-recycling" class="scroll-btn" data-target="section-recycling">Recycling Guide</a></li>
+          <li><a href="#section-products" class="scroll-btn" data-target="section-products">Green Products</a></li>
+        </ul>
+      </div>
+      <div class="footerCol">
+        <h4>Community</h4>
+        <ul>
+          <li><a href="#section-challenges" class="scroll-btn" data-target="section-challenges">Eco Challenges</a></li>
+          <li><a href="#section-ai-assistant" class="scroll-btn" data-target="section-ai-assistant">AI Assistant</a>
+          </li>
+          <li><a href="#section-eco-score" class="scroll-btn" data-target="section-eco-score">Eco Score</a></li>
+          <li><a href="#section-gallery" class="scroll-btn" data-target="section-gallery">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="footerCol">
+        <h4>Connect</h4>
+        <div class="socialIcons">
+          <a href="#" class="socialIconBtn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="socialIconBtn" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" class="socialIconBtn" aria-label="X Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footerBottom">
+      <span>© 2026 GreenLife. All rights reserved.</span>
+      <div>
+        <a href="#" style="margin-right:16px;">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Notification Toast -->
+  <div id="toast" class="toast-container" style="display:none;"></div>
+
+  <!-- Detail & Video Modals -->
+  <div id="detail-modal" class="modal-overlay" style="display:none;">
+    <div class="modal-content" style="max-width:700px; max-height:85vh; overflow-y:auto;">
+      <button id="detail-modal-close-btn" class="modal-close-btn" aria-label="Close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div id="detail-modal-body"></div>
+    </div>
+  </div>
+
+  <div id="video-modal" class="modal-overlay" style="display:none;">
+    <div class="modal-content">
+      <button id="video-modal-close-btn" class="modal-close-btn" aria-label="Close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <h3 id="modal-title" style="margin-bottom:16px; color:var(--primary-green);">Educational Video</h3>
+      <div
+        style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:8px; background:#000;">
+        <iframe id="modal-iframe" style="position:absolute; top:0; left:0; width:100%; height:100%; border:none;" src=""
+          allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/eco-score.js"></script>
+  <script src="js/ai-assistant.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>

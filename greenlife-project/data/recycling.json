@@ -1,0 +1,68 @@
+[
+  {
+    "id": "recy-1",
+    "itemName": "Plastic PET Bottles & Jugs",
+    "category": "Plastics",
+    "binType": "Blue Recycling Bin",
+    "binColor": "#1e88e5",
+    "preparation": "Rinse thoroughly, remove metal caps, and flatten bottle to save bin space.",
+    "recyclable": true,
+    "description": "Clear plastic drink bottles and water containers marked with resin code #1 PET.",
+    "tips": "Caps can often be recycled if screwed back tightly onto empty crushed bottles."
+  },
+  {
+    "id": "recy-2",
+    "itemName": "Corrugated Cardboard Boxes",
+    "category": "Paper & Cardboard",
+    "binType": "Blue Recycling Bin",
+    "binColor": "#1e88e5",
+    "preparation": "Flatten all boxes completely and remove any plastic packing tape.",
+    "recyclable": true,
+    "description": "Shipping boxes, cereal boxes, and dry food packaging.",
+    "tips": "Greasy pizza boxes or wet cardboard should go into compost or general waste, not recycling."
+  },
+  {
+    "id": "recy-3",
+    "itemName": "Glass Containers & Jars",
+    "category": "Glass",
+    "binType": "Green/Glass Bin",
+    "binColor": "#43a047",
+    "preparation": "Rinse out food remnants. Metal caps can be recycled separately.",
+    "recyclable": true,
+    "description": "Food condiment jars, glass sauce containers, beverage bottles.",
+    "tips": "Mirrors, ceramics, and light bulbs cannot be recycled with container glass."
+  },
+  {
+    "id": "recy-4",
+    "itemName": "Aluminum Beverage Cans",
+    "category": "Metals",
+    "binType": "Blue Recycling Bin",
+    "binColor": "#1e88e5",
+    "preparation": "Empty and rinse. Do not crush if your local program uses optical sorters.",
+    "recyclable": true,
+    "description": "Soda cans, aluminum foil (clean), and metal food tins.",
+    "tips": "Aluminum can be recycled infinitely without losing material quality."
+  },
+  {
+    "id": "recy-5",
+    "itemName": "Expanded Polystyrene (Styrofoam)",
+    "category": "Non-Recyclable",
+    "binType": "Black Trash Bin",
+    "binColor": "#424242",
+    "preparation": "Break down large foam pieces to fit in general trash.",
+    "recyclable": false,
+    "description": "Foam coffee cups, takeout clam shells, and protective electronics packaging.",
+    "tips": "Look for specialized local drop-off centers as municipal curbside bins do not accept foam."
+  },
+  {
+    "id": "recy-6",
+    "itemName": "Rechargeable Lithium Batteries",
+    "category": "Hazardous Waste",
+    "binType": "E-Waste Drop-off Bin",
+    "binColor": "#fb8c00",
+    "preparation": "Tape over battery terminals with clear electrical tape before recycling.",
+    "recyclable": true,
+    "description": "Laptop batteries, AA/AAA lithium batteries, phone batteries.",
+    "tips": "NEVER throw batteries in regular trash bins due to serious fire hazard risk."
+  }
+]

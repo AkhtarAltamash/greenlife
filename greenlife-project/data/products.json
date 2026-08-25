@@ -1,0 +1,110 @@
+[
+  {
+    "id": "prod-1",
+    "name": "Bamboo Toothbrush Set",
+    "category": "Personal Care",
+    "price": 3.99,
+    "rating": 4.8,
+    "reviewsCount": 128,
+    "image": "images/mt76xov9-ezbk79n.png",
+    "shortDescription": "Biodegradable organic bamboo handle with soft charcoal-infused bristles.",
+    "fullDescription": "Replace single-use plastic toothbrushes with this lightweight organic bamboo toothbrush set. Crafted from sustainably harvested bamboo with soft charcoal-infused bristles.",
+    "features": [
+      "100% Organically Grown Bamboo Handle",
+      "Soft Charcoal-Infused BPA-Free Bristles",
+      "Biodegradable & Eco-Friendly Packaging",
+      "Naturally Antibacterial Properties"
+    ],
+    "featured": true
+  },
+  {
+    "id": "prod-2",
+    "name": "Reusable Water Bottle",
+    "category": "Accessories",
+    "price": 12.99,
+    "rating": 4.9,
+    "reviewsCount": 210,
+    "image": "images/mt76xov9-jqfea0u.png",
+    "shortDescription": "Vacuum insulated double-wall stainless steel bottle. Keeps drinks cold for 24h.",
+    "fullDescription": "Say goodbye to disposable plastic bottles forever. Made from food-grade 18/8 stainless steel, this double-wall vacuum insulated flask keeps cold drinks chilly for 24h.",
+    "features": [
+      "18/8 Food Grade Stainless Steel",
+      "BPA-Free & Leakproof Lid",
+      "Keeps cold 24h / hot 12h",
+      "Sweat-Proof Powder Coat Finish"
+    ],
+    "featured": true
+  },
+  {
+    "id": "prod-3",
+    "name": "Eco Laundry Detergent",
+    "category": "Home & Kitchen",
+    "price": 8.99,
+    "rating": 4.7,
+    "reviewsCount": 94,
+    "image": "images/mt76xov9-1x7cj1k.png",
+    "shortDescription": "Plant-powered concentrated sheets, zero-waste plastic free cardboard packaging.",
+    "fullDescription": "Plant-powered laundry detergent sheets that dissolve completely in hot or cold water. Pre-measured sheets eliminate heavy plastic jugs and messy liquids.",
+    "features": [
+      "Zero-Waste Cardboard Packaging",
+      "Dissolves Completely in Cold Water",
+      "Hypoallergenic & Sensitive Skin Safe",
+      "Phosphate-Free & Biodegradable Formula"
+    ],
+    "featured": true
+  },
+  {
+    "id": "prod-4",
+    "name": "Organic Cotton Tote Bag",
+    "category": "Accessories",
+    "price": 6.50,
+    "rating": 4.6,
+    "reviewsCount": 78,
+    "image": "images/mt76y1x3-gces3ep.png",
+    "shortDescription": "Heavy-duty organic cotton canvas shopping tote for plastic-free groceries.",
+    "fullDescription": "Durable, washable organic cotton canvas tote bag with reinforced handles. Holds up to 30 lbs of fresh market produce.",
+    "features": [
+      "100% Certified Organic Cotton",
+      "Reinforced Double-Stitched Handles",
+      "Machine Washable & Reusable",
+      "Zero Plastic Material"
+    ],
+    "featured": false
+  },
+  {
+    "id": "prod-5",
+    "name": "Beeswax Food Wraps (Set of 3)",
+    "category": "Home & Kitchen",
+    "price": 14.50,
+    "rating": 4.8,
+    "reviewsCount": 112,
+    "image": "images/mt76y1x3-ibgeygh.png",
+    "shortDescription": "Natural beeswax coated organic cotton wraps replacing single-use cling plastic wrap.",
+    "fullDescription": "Washable, reusable food wraps crafted from organic cotton infused with sustainably sourced beeswax, jojoba oil, and tree resin.",
+    "features": [
+      "Set of Small, Medium & Large Wraps",
+      "100% Natural Organic Cotton & Beeswax",
+      "Reusable for Up to 1 Year",
+      "Fully Compostable at End of Life"
+    ],
+    "featured": false
+  },
+  {
+    "id": "prod-6",
+    "name": "Glass Meal Prep Containers",
+    "category": "Home & Kitchen",
+    "price": 22.99,
+    "rating": 4.9,
+    "reviewsCount": 165,
+    "image": "images/mt76y1x3-si52rhy.png",
+    "shortDescription": "High borosilicate glass food storage containers with bamboo airtight lids.",
+    "fullDescription": "Oven-safe borosilicate glass containers featuring eco-friendly bamboo wood lids with silicone airtight seals.",
+    "features": [
+      "Oven, Microwave & Dishwasher Safe Glass",
+      "Airtight Natural Bamboo Lids",
+      "Stain & Odor Resistant",
+      "Stackable Space Saving Design"
+    ],
+    "featured": false
+  }
+]

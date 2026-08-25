@@ -1,0 +1,50 @@
+[
+  {
+    "id": "gal-1",
+    "title": "Home Energy Saving Guide",
+    "category": "Videos",
+    "type": "video",
+    "mediaUrl": "images/mt76z3ej-4u4fl1h.png",
+    "description": "Educational video tutorial demonstrating simple ways to eliminate phantom power draw in your living space."
+  },
+  {
+    "id": "gal-2",
+    "title": "Ocean Plastic Reduction",
+    "category": "Images",
+    "type": "image",
+    "mediaUrl": "images/mt76yzhf-jhxnmzv.png",
+    "description": "High resolution community documentary imagery showcasing beach cleanup activities."
+  },
+  {
+    "id": "gal-3",
+    "title": "Composting Scraps Tutorial",
+    "category": "Videos",
+    "type": "video",
+    "mediaUrl": "images/mt76z3ej-kc68csy.png",
+    "description": "Step-by-step video guide on balancing nitrogen and carbon in urban balcony compost bins."
+  },
+  {
+    "id": "gal-4",
+    "title": "Recycling Sorting Index",
+    "category": "Posters",
+    "type": "image",
+    "mediaUrl": "images/mt76yzhf-lg017uk.png",
+    "description": "Printable infographic poster summarizing local municipal waste sorting guidelines."
+  },
+  {
+    "id": "gal-5",
+    "title": "Zero-Waste Kitchen Secrets",
+    "category": "Videos",
+    "type": "video",
+    "mediaUrl": "images/mt76z3ej-pf16n5k.png",
+    "description": "Video walkthrough showing how to store fresh produce without plastic wraps or bags."
+  },
+  {
+    "id": "gal-6",
+    "title": "Sustainable Living Poster",
+    "category": "Posters",
+    "type": "image",
+    "mediaUrl": "images/mt76yzhf-sdxuhga.png",
+    "description": "Community action poster highlighting 10 daily sustainable habits for urban households."
+  }
+]

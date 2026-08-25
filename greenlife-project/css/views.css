@@ -1,0 +1,779 @@
+.figma-hero {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  padding: 80px;
+  background-color: var(--page-bg);
+}
+
+.figma-hero-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+}
+
+.figma-hero-title {
+  font-size: 4rem;
+  /* 64px */
+  font-weight: 800;
+  color: var(--primary-green);
+  line-height: 1.15;
+}
+
+.figma-hero-desc {
+  font-size: 1rem;
+  /* 16px */
+  color: var(--text-muted);
+  line-height: 1.625;
+  max-width: 600px;
+}
+
+.figma-hero-btns {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.figma-hero-guarantee {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.figma-hero-guarantee i {
+  color: var(--secondary-green);
+}
+
+.figma-hero-img-container {
+  flex: 1;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  max-width: 600px;
+  height: 480px;
+  width: 100%;
+}
+
+.figma-hero-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Home Sections */
+.figma-home-section {
+  padding: 80px;
+  background-color: var(--white);
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.figma-home-section.alt-bg {
+  background-color: var(--page-bg);
+}
+
+.figma-cards-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.figma-cards-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.figma-cards-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+/* Active Challenge Banner in Home (node 2:113) */
+.figma-challenge-banner {
+  background-color: var(--light-accent);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 32px 40px;
+  margin: 0 80px 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.progress-bar-container {
+  width: 280px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.progress-bar-track {
+  width: 100%;
+  height: 8px;
+  background-color: var(--pill-bg);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background-color: var(--accent-green);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+/* AI Banner in Home (node 2:129) */
+.figma-ai-banner {
+  background-color: var(--primary-green);
+  color: var(--white);
+  padding: 60px 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.figma-ai-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: var(--secondary-green);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.figma-ai-avatar i {
+  font-size: 2rem;
+  color: var(--white);
+}
+
+
+.view-header {
+  padding: 60px 80px 40px;
+  background-color: var(--page-bg);
+}
+
+.view-content-wrapper {
+  padding: 0 80px 80px;
+}
+
+.mission-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 36px 40px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 60px;
+}
+
+.mission-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: var(--light-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.mission-icon i {
+  font-size: 1.5rem;
+  color: var(--secondary-green);
+}
+
+.team-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  text-align: center;
+}
+
+.team-img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+}
+
+.team-info {
+  padding: 20px;
+}
+
+
+.controls-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.pro-tip-box {
+  background-color: var(--light-accent);
+  border-left: 4px solid var(--secondary-green);
+  padding: 24px;
+  border-radius: var(--radius-md);
+  margin: 32px 0;
+}
+
+/* --------------------------------------------------------------------------
+   Section 4: Recycling Guide (#section-recycling) - Figma node 2:433
+   -------------------------------------------------------------------------- */
+.recycling-item-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.recycling-item-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.category-pill {
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.category-pill.recycle {
+  background-color: var(--pill-bg);
+  color: var(--primary-green);
+}
+
+.category-pill.compost {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.category-pill.hazardous {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+/* --------------------------------------------------------------------------
+   Section 5: Green Products & Detail (#section-products) - Figma node 2:584
+   -------------------------------------------------------------------------- */
+.product-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+
+.product-gallery {
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  background-color: var(--white);
+  border: 1px solid var(--border-color);
+}
+
+.product-gallery img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+
+.specs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.specs-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9375rem;
+  color: var(--text-dark);
+}
+
+.specs-item i {
+  color: var(--secondary-green);
+}
+
+/* --------------------------------------------------------------------------
+   Section 6: Eco Challenges (#section-challenges) - Figma node 2:969
+   -------------------------------------------------------------------------- */
+.checklist-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.checklist-item {
+  background-color: var(--page-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.checklist-item:hover {
+  background-color: var(--light-accent);
+}
+
+.checklist-item.completed {
+  background-color: var(--light-accent);
+  border-color: var(--accent-green);
+}
+
+.checklist-item.completed .checkbox-icon {
+  background-color: var(--primary-green);
+  color: var(--white);
+  border-color: var(--primary-green);
+}
+
+.checkbox-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  border: 2px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  color: transparent;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Section 7: AI Eco Assistant (#section-ai-assistant) - Figma node 2:1118
+   -------------------------------------------------------------------------- */
+.ai-chat-layout {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 32px;
+}
+
+.ai-sidebar {
+  background-color: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ai-chat-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  height: 540px;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-messages-area {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background-color: var(--page-bg);
+  border-radius: var(--radius-md);
+  margin-bottom: 20px;
+}
+
+.chat-bubble {
+  max-width: 80%;
+  padding: 14px 20px;
+  border-radius: 14px;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.chat-bubble.bot {
+  align-self: flex-start;
+  background-color: var(--light-accent);
+  border: 1px solid var(--border-color);
+  color: var(--primary-green);
+}
+
+.chat-bubble.user {
+  align-self: flex-end;
+  background-color: var(--primary-green);
+  color: var(--white);
+}
+
+.chat-chips {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.preset-chip {
+  background-color: var(--white);
+  border: 1px solid var(--border-color);
+  padding: 6px 14px;
+  border-radius: 16px;
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.preset-chip:hover {
+  background-color: var(--light-accent);
+  color: var(--primary-green);
+}
+
+/* --------------------------------------------------------------------------
+   Section 8: Eco Score Dashboard (#section-eco-score) - Figma node 2:1254
+   -------------------------------------------------------------------------- */
+.eco-score-dashboard {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 48px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.score-ring-wrapper {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  margin: 32px 0;
+}
+
+.score-ring-svg {
+  transform: rotate(-90deg);
+  width: 100%;
+  height: 100%;
+}
+
+.score-ring-bg {
+  fill: none;
+  stroke: var(--light-accent);
+  stroke-width: 14;
+}
+
+.score-ring-progress {
+  fill: none;
+  stroke: var(--secondary-green);
+  stroke-width: 14;
+  stroke-linecap: round;
+  stroke-dasharray: 565;
+  stroke-dashoffset: 200;
+  transition: stroke-dashoffset 1s ease-in-out;
+}
+
+.score-ring-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.score-number {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--primary-green);
+  line-height: 1;
+}
+
+.score-label {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.score-stats-grid {
+  display: flex;
+  gap: 32px;
+  margin-top: 32px;
+  border-top: 1px solid var(--border-color);
+  padding-top: 24px;
+  width: 100%;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* --------------------------------------------------------------------------
+   Section 9: Gallery & Media (#section-gallery) - Figma node 2:1372
+   -------------------------------------------------------------------------- */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.gallery-card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background-color: var(--white);
+  border: 1px solid var(--border-color);
+  height: 260px;
+  cursor: pointer;
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gallery-play-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gallery-play-overlay i {
+  font-size: 3.5rem;
+  color: var(--white);
+  opacity: 0.9;
+  transition: transform 0.2s ease;
+}
+
+.gallery-card:hover .gallery-play-overlay i {
+  transform: scale(1.1);
+}
+
+/* --------------------------------------------------------------------------
+   Section 10: Contact Us (#section-contact) - Figma node 2:1490
+   -------------------------------------------------------------------------- */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+
+.contact-info-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px;
+  background-color: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+}
+
+.contact-info-card i {
+  font-size: 1.5rem;
+  color: var(--secondary-green);
+  margin-top: 4px;
+}
+
+/* --------------------------------------------------------------------------
+   Section 11: User Profile (#section-profile) - Figma node 4:567
+   -------------------------------------------------------------------------- */
+.profile-card {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 40px;
+  width: 100%;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.form-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--primary-green);
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  background-color: var(--white);
+  font-size: 0.9375rem;
+  outline: none;
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  border-color: var(--secondary-green);
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Media Queries (Fully Fluid for all Breakpoints)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+  .figma-hero {
+    flex-direction: column-reverse;
+    padding: 60px 32px;
+    gap: 40px;
+  }
+
+  .figma-hero-title {
+    font-size: 3rem;
+  }
+
+  .figma-hero-img-container {
+    height: 360px;
+  }
+
+  .figma-home-section {
+    padding: 60px 32px;
+  }
+
+  .view-header,
+  .view-content-wrapper {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+
+  .figma-cards-grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .figma-cards-grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ai-chat-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .product-detail-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .figma-challenge-banner,
+  .figma-ai-banner {
+    margin-left: 32px;
+    margin-right: 32px;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 40px 32px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .figma-hero {
+    padding: 40px 20px;
+  }
+
+  .figma-hero-title {
+    font-size: 2.25rem;
+  }
+
+  .figma-home-section {
+    padding: 40px 20px;
+  }
+
+  .view-header {
+    padding: 40px 20px 20px;
+  }
+
+  .view-content-wrapper {
+    padding: 0 20px 40px;
+  }
+
+  .figma-challenge-banner,
+  .figma-ai-banner {
+    margin-left: 20px;
+    margin-right: 20px;
+    padding: 24px 20px;
+  }
+
+  .figma-cards-grid-4,
+  .figma-cards-grid-3,
+  .figma-cards-grid-2,
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .recycling-item-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .mission-card {
+    flex-direction: column;
+    padding: 24px;
+  }
+
+  .profile-card {
+    padding: 24px 20px;
+  }
+
+  .eco-score-dashboard {
+    padding: 28px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .figma-hero-title {
+    font-size: 1.85rem;
+  }
+
+  .figma-hero-img-container {
+    height: 260px;
+  }
+
+  .score-stats-grid {
+    gap: 16px;
+  }
+}

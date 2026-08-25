@@ -1,0 +1,58 @@
+[
+  {
+    "id": "chal-1",
+    "title": "Zero Single-Use Plastic Day",
+    "category": "Recycling",
+    "points": 50,
+    "frequency": "Daily",
+    "difficulty": "Easy",
+    "description": "Refuse all single-use plastic bags, cups, straws, and food containers for a full 24 hours.",
+    "actionSteps": [
+      "Carry reusable bags for any shopping trip.",
+      "Bring your own travel mug for coffee or tea.",
+      "Say 'no straw, please' when ordering drinks out."
+    ]
+  },
+  {
+    "id": "chal-2",
+    "title": "5-Minute Power Shower Challenge",
+    "category": "Water",
+    "points": 30,
+    "frequency": "Daily",
+    "difficulty": "Easy",
+    "description": "Set a timer and limit your total shower duration to 5 minutes or less to conserve fresh water.",
+    "actionSteps": [
+      "Play a 5-minute song to keep track of shower time.",
+      "Turn off the shower head while soaping up.",
+      "Track your saved gallons on the Eco Score dashboard."
+    ]
+  },
+  {
+    "id": "chal-3",
+    "title": "Unplug Phantom Devices Weekend",
+    "category": "Energy",
+    "points": 75,
+    "frequency": "Weekly",
+    "difficulty": "Medium",
+    "description": "Unplug all unused chargers, appliances, and electronics over the weekend to eliminate phantom energy drain.",
+    "actionSteps": [
+      "Inspect home for idle electronics plugged into wall sockets.",
+      "Use switchable power strips to quickly cut standby power.",
+      "Unplug phone chargers once devices reach full charge."
+    ]
+  },
+  {
+    "id": "chal-4",
+    "title": "Plant-Based Meal Pioneer",
+    "category": "Sustainable Shopping",
+    "points": 100,
+    "frequency": "Weekly",
+    "difficulty": "Medium",
+    "description": "Replace meat and dairy items with plant-based protein meals for three consecutive days.",
+    "actionSteps": [
+      "Prepare meals centered on beans, lentils, tofu, and vegetables.",
+      "Explore local farmers markets for fresh seasonal produce.",
+      "Share your recipe creations in the GreenLife community."
+    ]
+  }
+]

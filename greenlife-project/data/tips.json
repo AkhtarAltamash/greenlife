@@ -1,0 +1,94 @@
+[
+  {
+    "id": "tip-1",
+    "title": "Reduce Household Water Usage by 30%",
+    "category": "Water",
+    "readTime": "4 min read",
+    "difficulty": "Easy",
+    "impact": "High Impact",
+    "image": "images/mt76z3dt-7981rw8.png",
+    "shortDescription": "Simple daily modifications to your bathroom and kitchen routines can drastically reduce water waste.",
+    "fullDescription": "Water conservation is one of the most effective ways to lower your environmental footprint. By making simple adjustments to daily household habits, such as installing low-flow aerators, turning off taps while brushing teeth, and fixing minor leaks promptly, an average home can save thousands of gallons of water annually.",
+    "steps": [
+      "Install aerators on all bathroom and kitchen faucets.",
+      "Limit showers to 5 minutes or less.",
+      "Turn off running water while brushing teeth or shaving.",
+      "Fix dripping faucets immediately to avoid wasting up to 20 gallons daily."
+    ],
+    "keyTakeaways": [
+      "Saves up to 1,000 gallons per month.",
+      "Reduces monthly utility bills.",
+      "Protects local watershed ecosystems."
+    ],
+    "featured": true
+  },
+  {
+    "id": "tip-2",
+    "title": "Mastering Home Composting Basics",
+    "category": "Recycling",
+    "readTime": "5 min read",
+    "difficulty": "Medium",
+    "impact": "High Impact",
+    "image": "images/mt76z3dt-eztq76b.png",
+    "shortDescription": "Turn kitchen scraps and yard waste into rich nutrient dense soil for your garden.",
+    "fullDescription": "Composting diverts food scraps and organic waste from landfills, where they would otherwise release harmful methane emissions. Learn how to balance greens and browns to create nutrient-packed compost right in your backyard or kitchen balcony.",
+    "steps": [
+      "Select a dedicated compost bin or outdoor area.",
+      "Layer nitrogen-rich greens (fruit peels, coffee grounds) with carbon-rich browns (dry leaves, cardboard).",
+      "Keep compost moist like a wrung-out sponge.",
+      "Turn the pile every 1-2 weeks to introduce oxygen."
+    ],
+    "keyTakeaways": [
+      "Diverts over 30% of household waste from landfills.",
+      "Enriches soil quality naturally without chemical fertilizers.",
+      "Reduces household greenhouse gas emissions."
+    ],
+    "featured": true
+  },
+  {
+    "id": "tip-3",
+    "title": "Energy-Efficient Home Lighting Setup",
+    "category": "Energy",
+    "readTime": "3 min read",
+    "difficulty": "Easy",
+    "impact": "Medium Impact",
+    "image": "images/mt76z3dt-rw3uc1x.png",
+    "shortDescription": "Switching to LED lights and smart power strips dramatically slashes home energy consumption.",
+    "fullDescription": "Lighting accounts for nearly 15% of a typical residential electricity bill. Upgrading to LED bulbs, taking advantage of natural daylighting, and unplugging phantom energy drainers can effortlessly lower your electricity footprint.",
+    "steps": [
+      "Replace traditional incandescent bulbs with high-efficiency LEDs.",
+      "Use smart plugs or power strips with auto shutdown for electronics.",
+      "Maximize natural sunlight by opening blinds during daytime hours.",
+      "Clean light fixtures regularly to ensure maximum luminosity."
+    ],
+    "keyTakeaways": [
+      "LED bulbs use up to 85% less energy than standard incandescent light bulbs.",
+      "LEDs last up to 25 times longer.",
+      "Cut household electricity expenses substantially."
+    ],
+    "featured": true
+  },
+  {
+    "id": "tip-4",
+    "title": "Zero-Waste Grocery Shopping Guide",
+    "category": "Sustainable Living",
+    "readTime": "6 min read",
+    "difficulty": "Medium",
+    "impact": "High Impact",
+    "image": "images/mt76z3dt-2ek4kct.png",
+    "shortDescription": "Avoid single-use plastics entirely with reusable produce bags and bulk store shopping habits.",
+    "fullDescription": "Shopping zero-waste is easier than it seems. By preparing before visiting the grocery store with cotton bags, glass jars, and a clear list, you can purchase fresh produce and dry goods without taking home single-use plastic packaging.",
+    "steps": [
+      "Bring your own mesh produce bags and tote bags to the market.",
+      "Buy dry items like rice, oats, and nuts from bulk bins.",
+      "Choose items packaged in glass or cardboard over plastic containers.",
+      "Support local farmers markets for fresher, package-free produce."
+    ],
+    "keyTakeaways": [
+      "Eliminates hundreds of single-use plastic bags per year.",
+      "Reduces food waste by buying exact bulk quantities needed.",
+      "Supports local organic producers and eco-conscious businesses."
+    ],
+    "featured": false
+  }
+]
